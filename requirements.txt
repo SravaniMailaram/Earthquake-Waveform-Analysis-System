@@ -1,0 +1,7 @@
+obspy
+numpy
+pandas
+matplotlib
+PyQt5
+requests
+scipy
